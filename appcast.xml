@@ -4,13 +4,13 @@
     <title>Wisp</title>
     <link>https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/appcast.xml</link>
     <item>
-      <title>Wisp 1.4.3</title>
-      <pubDate>Tue, 20 Oct 2026 13:33:25 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <title>Wisp 1.4.4</title>
+      <pubDate>Tue, 20 Oct 2026 16:49:05 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li><b>Answers stream in.</b> Words show up as the AI writes them, instead of all at once.</li><li><b>Faster Translate, Summarize and Rewrite.</b> When Wisp reads the text clearly, it sends just the words: quicker, and it uses less of your free Gemini quota.</li><li><b>No more slow first capture after an update.</b></li><li><b>Use LM Studio or Ollama on another computer</b>, like a PC at home: Settings → AI connection → Server.</li></ul>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-1.4.3.dmg" sparkle:edSignature="xntoOJ9r0Ki1bPGT8pHGrVfSZmoYgIOXcPx8MvNP3GoL9jWx5IKFJrWOwWBXDJeASd5ABTr6Wirnfj9mmc6TAA==" length="3772851" type="application/octet-stream" />
+      <description><![CDATA[<p>New: a step-by-step setup guide gets new users from download to their first answer in about a minute.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-1.4.4.dmg" sparkle:edSignature="XHnkSv3avn9xG2hRjfOkysUwFaEt6sVBZR0zG+V09qGMKKyum85hVvPffnWEV1/1unHsaFyLe5AyE/PHkvnWCg==" length="4206207" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
