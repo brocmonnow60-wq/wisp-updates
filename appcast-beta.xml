@@ -4,13 +4,13 @@
     <title>Wisp Beta</title>
     <link>https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/appcast-beta.xml</link>
     <item>
-      <title>Wisp Beta 1.5.4</title>
-      <pubDate>Mon, 14 Dec 2026 13:09:11 +0000</pubDate>
-      <sparkle:version>1508</sparkle:version>
-      <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+      <title>Wisp Beta 1.5.5</title>
+      <pubDate>Mon, 14 Dec 2026 14:30:49 +0000</pubDate>
+      <sparkle:version>1509</sparkle:version>
+      <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Choose Settings → AI connection → On Mac to download a Qwen3 model directly in Wisp. See estimated memory use and a recommendation for multitasking. Process selected text locally after installation, without an API key. Text and OCR only.</p>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-Beta-1.5.4.dmg" sparkle:edSignature="yDVSW8EI9zUA0GOyoVIizXovu6GjjjrEJmIJLCOWMdSgfPw1ERJEP0lqErKiZW9dwzFR17A+lp3p5G/jApoGAg==" length="8067503" type="application/octet-stream" />
+      <description><![CDATA[<p>On Mac now includes Qwen3-VL. Choose Vision + text to interpret screenshots, charts and photos locally. Wisp installs both model files and verifies them before use. Text-only models are still available.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-Beta-1.5.5.dmg" sparkle:edSignature="TRuXnoKNftX+laVj1sMRp/DmT/qvP2slZ3JJvXwysvJdSdHlq+5G2bLT4qK1bleFnvbvrNcahxX88saMpEwLAw==" length="9523668" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
