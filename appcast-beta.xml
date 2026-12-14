@@ -4,13 +4,13 @@
     <title>Wisp Beta</title>
     <link>https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/appcast-beta.xml</link>
     <item>
-      <title>Wisp Beta 1.5.5</title>
-      <pubDate>Mon, 14 Dec 2026 14:30:49 +0000</pubDate>
-      <sparkle:version>1509</sparkle:version>
-      <sparkle:shortVersionString>1.5.5</sparkle:shortVersionString>
+      <title>Wisp Beta 1.5.8</title>
+      <pubDate>Mon, 14 Dec 2026 20:20:23 +0000</pubDate>
+      <sparkle:version>1510</sparkle:version>
+      <sparkle:shortVersionString>1.5.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>On Mac now includes Qwen3-VL. Choose Vision + text to interpret screenshots, charts and photos locally. Wisp installs both model files and verifies them before use. Text-only models are still available.</p>]]></description>
-      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-Beta-1.5.5.dmg" sparkle:edSignature="TRuXnoKNftX+laVj1sMRp/DmT/qvP2slZ3JJvXwysvJdSdHlq+5G2bLT4qK1bleFnvbvrNcahxX88saMpEwLAw==" length="9523668" type="application/octet-stream" />
+      <description><![CDATA[<p><strong>Wisp 27 Beta (1.5.8)</strong> — Instant Rewrite (⌃⌥W), Private On-Mac Vision + Hugging Face GGUF search, Local Wisp Agent + opt-in Full Access mode, 100% local Wisp Memory, interactive December Snow UI (auto-reverts after Christmas), animated Wisp 27 launch reveal, and 1-click Report a Bug.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/brocmonnow60-wq/wisp-updates/main/Wisp-Beta-1.5.8.dmg" sparkle:edSignature="dKwElneZkaRyEE1j4IfrCrlU8F1EOoSJj8JN51y9FDLTJR+CRG4P1r8jJwzSvqyJNGZEUrhp4X5qNP3EgzRmAg==" length="11692010" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
